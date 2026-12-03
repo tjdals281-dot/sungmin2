@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>사천우체국 | 국민과 함께하는 우편·금융 정보 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 유틸리티 바 -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>대한민국 우정사업본부 부산지방우정청 소속</span>
+      <div class="top-bar-links">
+        <a href="#guide">창구 운영시간</a>
+        <span class="divider">|</span>
+        <a href="#location">오시는 길</a>
+        <span class="divider">|</span>
+        <a href="tel:1588-1300">우편고객센터 1588-1300</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 메인 헤더 -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="사천우체국 홈">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 28" width="32" height="24" fill="none">
+            <rect x="1" y="2" width="34" height="24" rx="4" fill="#E60012"/>
+            <path d="M4 6L18 16L32 6" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 18H24" stroke="#FFD100" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div class="logo-text">
+          <strong>사천우체국</strong>
+          <span>Sacheon Post Office</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="주 메뉴">
+        <a href="#services" class="nav-link">주요 업무</a>
+        <a href="#guide" class="nav-link">이용 안내</a>
+        <a href="#faq" class="nav-link">공지 · FAQ</a>
+        <a href="#location" class="nav-link">오시는 길</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-badge">경상남도 사천시 대표 우정기관</span>
+        <h1>빠르고 정확한 우편,<br />믿을 수 있는 <em>사천우체국</em></h1>
+        <p class="hero-desc">
+          사천우체국은 지역 주민과 기업을 위해 국내·국제 우편, 택배, 우체국 예금·보험,
+          생활민원 서비스를 한곳에서 편리하게 제공합니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">주요 업무 보기</a>
+          <a href="#guide" class="btn btn-outline">창구 운영시간 안내</a>
+        </div>
+        <div class="hero-mascot">
+          <img src="maple-character.jpg" alt="사천우체국 메이플스토리 스타일 마스코트 캐릭터" />
+          <div class="mascot-bubble">
+            <strong>사천우체국 특급 배달!</strong>
+            <span>우편·금융 업무를 쉽고 빠르게 안내해 드려요.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>빠른 서비스 안내</h2>
+        <div class="quick-search">
+          <label for="trackingInput" class="sr-only">등기번호 또는 운송장 번호 입력</label>
+          <input type="text" id="trackingInput" placeholder="등기번호 13자리 입력 (예: 6012345678901)" maxlength="20" />
+          <button type="button" id="trackingBtn" class="btn btn-primary">조회 안내</button>
+        </div>
+        <p id="trackingResult" class="tracking-result" aria-live="polite"></p>
+
+        <div class="quick-info-list">
+          <div class="quick-info-item">
+            <span class="qi-label">우편 창구</span>
+            <strong class="qi-value">평일 09:00 ~ 18:00</strong>
+          </div>
+          <div class="quick-info-item">
+            <span class="qi-label">금융 창구</span>
+            <strong class="qi-value">평일 09:00 ~ 16:30</strong>
+          </div>
+          <div class="quick-info-item">
+            <span class="qi-label">무인우편·ATM</span>
+            <strong class="qi-value">연중 07:00 ~ 23:30</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 주요 업무 섹션 -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">MAIN SERVICES</span>
+        <h2>사천우체국 주요 업무 안내</h2>
+        <p>국민의 일상과 가장 가까운 곳에서 제공하는 우정·금융 서비스를 확인하세요.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="업무 분류">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-category="all">전체 보기</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="post">우편 서비스</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="bank">우체국 예금</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="insurance">우체국 보험</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-category="life">생활 · 민원</button>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- 우편 서비스 -->
+        <article class="service-card" data-category="post">
+          <div class="card-icon post">📮</div>
+          <span class="card-badge">우편</span>
+          <h3>국내 우편 · 등기</h3>
+          <p>일반우편, 등기우편, 내용증명, 특별송달 등 중요 서류를 안전하고 정확하게 전달합니다.</p>
+          <ul class="card-list">
+            <li>일반/빠른등기 및 익일특급</li>
+            <li>내용증명 우편 접수 및 보관</li>
+            <li>우편물 배달증명 및 착불우편</li>
+          </ul>
+          <button class="card-more-btn" data-detail="post-domestic">자세히 보기 →</button>
+        </article>
+
+        <article class="service-card" data-category="post">
+          <div class="card-icon post">📦</div>
+          <span class="card-badge">우편</span>
+          <h3>우체국 택배 · 소포</h3>
+          <p>전국 어디서나 빠르고 안전한 익일 배달 원칙의 우체국 택배 및 방문접수 서비스를 제공합니다.</p>
+          <ul class="card-list">
+            <li>창구 접수 및 방문택배 예약</li>
+            <li>농수산물 신선식품 안심배송</li>
+            <li>제주·도서산간 지역 균일 배송</li>
+          </ul>
+          <button class="card-more-btn" data-detail="post-parcel">자세히 보기 →</button>
+        </article>
+
+        <article class="service-card" data-category="post">
+          <div class="card-icon post">✈️</div>
+          <span class="card-badge">우편</span>
+          <h3>국제우편 · EMS</h3>
+          <p>전 세계 주요 국가로 서류와 물품을 신속하게 발송하는 국제특급우편(EMS) 및 선편 소포입니다.</p>
+          <ul class="card-list">
+            <li>EMS / EMS 프리미엄 발송</li>
+            <li>국제소포 (항공/선편) 접수</li>
+            <li>세관신고서(CN22/23) 작성 안내</li>
+          </ul>
+          <button class="card-more-btn" data-detail="post-ems">자세히 보기 →</button>
+        </article>
+
+        <!-- 우체국 예금 -->
+        <article class="service-card" data-category="bank">
+          <div class="card-icon bank">🏦</div>
+          <span class="card-badge">금융</span>
+          <h3>우체국 예금 · 적금</h3>
+          <p>국가가 전액 지급을 보장하는 안전한 우체국 예금으로 입출금부터 목돈 마련까지 지원합니다.</p>
+          <ul class="card-list">
+            <li>자유입출금 및 정기예금·적금</li>
+            <li>체크카드 발급 및 인터넷뱅킹</li>
+            <li>타행 이체 및 공과금 수납</li>
+          </ul>
+          <button class="card-more-btn" data-detail="bank-deposit">자세히 보기 →</button>
+        </article>
+
+        <!-- 우체국 보험 -->
+        <article class="service-card" data-category="insurance">
+          <div class="card-icon insurance">🛡️</div>
+          <span class="card-badge">보험</span>
+          <h3>우체국 보험</h3>
+          <p>합리적인 보험료와 든든한 보장으로 국민 건강과 노후를 지키는 국영 보험 서비스입니다.</p>
+          <ul class="card-list">
+            <li>실손·건강·암·어린이 보험</li>
+            <li>연금보험 및 종신보험 상담</li>
+            <li>보험금 청구 창구 접수</li>
+          </ul>
+          <button class="card-more-btn" data-detail="insurance-life">자세히 보기 →</button>
+        </article>
+
+        <!-- 생활 민원 -->
+        <article class="service-card" data-category="life">
+          <div class="card-icon life">📱</div>
+          <span class="card-badge">생활·민원</span>
+          <h3>알뜰폰 · 민원우편</h3>
+          <p>우체국 알뜰폰 수탁 판매, 정부 민원서류 대행, 인지·증지 판매 등 생활 밀착 서비스를 제공합니다.</p>
+          <ul class="card-list">
+            <li>우체국 알뜰폰 요금제 상담</li>
+            <li>수입인지·수입증지 판매</li>
+            <li>전입신고 연계 주소이전 서비스</li>
+          </ul>
+          <button class="card-more-btn" data-detail="life-service">자세히 보기 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 이용 안내 섹션 -->
+  <section class="section section-alt" id="guide">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SERVICE GUIDE</span>
+        <h2>창구 이용 및 운영시간 안내</h2>
+        <p>방문 전 업무별 창구 운영시간과 구비서류를 확인하시면 더욱 빠르게 이용하실 수 있습니다.</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide-box">
+          <h3>창구별 운영시간</h3>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>구분</th>
+                <th>평일 운영시간</th>
+                <th>비고</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>우편 창구</strong></td>
+                <td>09:00 ~ 18:00</td>
+                <td>토·일·공휴일 휴무</td>
+              </tr>
+              <tr>
+                <td><strong>금융 창구</strong></td>
+                <td>09:00 ~ 16:30</td>
+                <td>예금·보험·공과금</td>
+              </tr>
+              <tr>
+                <td><strong>무인우편창구</strong></td>
+                <td>07:00 ~ 23:30</td>
+                <td>등기·소포 자동접수</td>
+              </tr>
+              <tr>
+                <td><strong>365 자동화코너</strong></td>
+                <td>07:00 ~ 23:30</td>
+                <td>ATM 입출금·이체</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="guide-box">
+          <h3>방문 시 유의사항</h3>
+          <ul class="notice-checklist">
+            <li>
+              <strong>금융 업무 신분증 지참</strong>
+              <span>통장 개설, 카드 발급, 해지 등 금융 창구 업무 시 실물 신분증(주민등록증, 운전면허증 등)이 필요합니다.</span>
+            </li>
+            <li>
+              <strong>내용증명 우편</strong>
+              <span>동일한 내용의 문서 3통을 준비하셔야 하며(발신인용, 수신인용, 우체국 보관용), 봉투를 봉함하지 않은 상태로 접수합니다.</span>
+            </li>
+            <li>
+              <strong>국제우편(EMS) 제한 품목</strong>
+              <span>리튬배터리 포함 전자제품, 액체류, 부패성 식품 등은 국가별 통관 규정에 따라 발송이 제한될 수 있습니다.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 공지사항 & FAQ 섹션 -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">NOTICE &amp; FAQ</span>
+        <h2>공지사항 및 자주 묻는 질문</h2>
+      </div>
+
+      <div class="faq-layout">
+        <div class="notice-panel">
+          <h3>사천우체국 주요 공지</h3>
+          <ul class="notice-list">
+            <li>
+              <span class="notice-badge">안내</span>
+              <a href="#guide">무인우편창구 이용 시 일반등기 및 소포 간편 접수 가능</a>
+              <time>2026.12.01</time>
+            </li>
+            <li>
+              <span class="notice-badge">금융</span>
+              <a href="#services">우체국 예금·보험 비대면 모바일 앱(잇다) 서비스 안내</a>
+              <time>2026.11.20</time>
+            </li>
+            <li>
+              <span class="notice-badge">우편</span>
+              <a href="#services">동절기 농수산물 신선식품 택배 포장 유의사항 안내</a>
+              <time>2026.11.10</time>
+            </li>
+          </ul>
+        </div>
+
+        <div class="faq-panel">
+          <h3>자주 묻는 질문 (FAQ)</h3>
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <button class="accordion-btn" aria-expanded="false">
+                <span>등기우편물을 집에서 받지 못했을 때는 어떻게 하나요?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>부재중일 경우 우편물 도착 안내서가 부착되며, 안내서에 기재된 보관 우체국(사천우체국 등)에 신분증을 지참해 방문 수령하시거나 재배달을 요청하실 수 있습니다.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn" aria-expanded="false">
+                <span>우체국 택배 방문접수는 어떻게 신청하나요?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>인터넷우체국(epost.go.kr) 또는 우체국 앱에서 방문접수를 예약하시면 집배원이 지정된 날짜에 방문하여 소포를 수거합니다. 창구 직접 접수 시 요금이 더 저렴합니다.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn" aria-expanded="false">
+                <span>우체국 예금은 얼마까지 보호되나요?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="accordion-content">
+                <p>우체국 예금과 보험은 「우체국예금·보험에 관한 법률」에 따라 국가가 원금과 이자의 지급을 전액 보장합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 오시는 길 섹션 -->
+  <section class="section section-alt" id="location">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">LOCATION</span>
+        <h2>사천우체국 오시는 길</h2>
+      </div>
+
+      <div class="location-card">
+        <div class="location-info">
+          <h3>사천우체국 기본 정보</h3>
+          <dl class="info-dl">
+            <div>
+              <dt>주소</dt>
+              <dd>경상남도 사천시 사천읍 옥산로 일대 (사천우체국)</dd>
+            </div>
+            <div>
+              <dt>우편번호</dt>
+              <dd>52520 (사천읍 기준)</dd>
+            </div>
+            <div>
+              <dt>고객센터</dt>
+              <dd>1588-1300 (우편) / 1588-1900 (금융·보험)</dd>
+            </div>
+            <div>
+              <dt>주차 안내</dt>
+              <dd>민원인 전용 주차장 이용 가능 (창구 이용 시간 내 무료)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="location-map-box">
+          <div class="map-placeholder">
+            <div class="map-pin">📍</div>
+            <strong>사천우체국</strong>
+            <p>경상남도 사천시 사천읍</p>
+            <a href="https://map.naver.com/p/search/사천우체국" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              네이버 지도에서 보기 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>사천우체국</strong>
+        <p>국민에게 행복을 전하는 대한민국 우정사업본부</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.epost.go.kr" target="_blank" rel="noopener noreferrer">인터넷우체국</a>
+        <a href="https://www.epostbank.go.kr" target="_blank" rel="noopener noreferrer">우체국예금보험</a>
+        <a href="https://www.koreapost.go.kr" target="_blank" rel="noopener noreferrer">우정사업본부</a>
+      </div>
+      <p class="footer-copy">© 2026 사천우체국 정보전달 포털. 본 페이지는 국민 안내용 정보 포털입니다.</p>
+    </div>
+  </footer>
+
+  <!-- 상세 안내 모달 -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      <span class="modal-tag" id="modalTag">업무 안내</span>
+      <h3 id="modalTitle">상세 정보</h3>
+      <p id="modalDesc"></p>
+      <ul id="modalList" class="modal-list"></ul>
+      <div class="modal-footer">
+        <button class="btn btn-primary" id="modalConfirm">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
